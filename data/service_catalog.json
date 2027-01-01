@@ -1,0 +1,74 @@
+{
+  "auth": {
+    "owner_team": "identity-security",
+    "slack_channel": "#team-identity",
+    "sla_hours": 4,
+    "escalation_contact": "@identity-oncall"
+  },
+  "billing": {
+    "owner_team": "revenue-engineering",
+    "slack_channel": "#team-billing",
+    "sla_hours": 2,
+    "escalation_contact": "@billing-oncall"
+  },
+  "checkout": {
+    "owner_team": "commerce-core",
+    "slack_channel": "#team-checkout",
+    "sla_hours": 2,
+    "escalation_contact": "@checkout-oncall"
+  },
+  "database": {
+    "owner_team": "data-platform",
+    "slack_channel": "#team-db-ops",
+    "sla_hours": 1,
+    "escalation_contact": "@dba-oncall"
+  },
+  "api-gateway": {
+    "owner_team": "edge-infra",
+    "slack_channel": "#team-edge",
+    "sla_hours": 1,
+    "escalation_contact": "@edge-oncall"
+  },
+  "frontend-ui": {
+    "owner_team": "web-experience",
+    "slack_channel": "#team-web-ui",
+    "sla_hours": 24,
+    "escalation_contact": "@web-oncall"
+  },
+  "mobile-app": {
+    "owner_team": "mobile-engineering",
+    "slack_channel": "#team-mobile",
+    "sla_hours": 8,
+    "escalation_contact": "@mobile-oncall"
+  },
+  "notifications": {
+    "owner_team": "messaging-platform",
+    "slack_channel": "#team-messaging",
+    "sla_hours": 8,
+    "escalation_contact": "@messaging-oncall"
+  },
+  "analytics": {
+    "owner_team": "data-insights",
+    "slack_channel": "#team-analytics",
+    "sla_hours": 24,
+    "escalation_contact": "@analytics-oncall"
+  },
+  "search": {
+    "owner_team": "discovery-search",
+    "slack_channel": "#team-search",
+    "sla_hours": 8,
+    "escalation_contact": "@search-oncall"
+  },
+  "payments": {
+    "owner_team": "payments-infra",
+    "slack_channel": "#team-payments",
+    "sla_hours": 2,
+    "escalation_contact": "@payments-oncall"
+  },
+  "webhooks": {
+    "owner_team": "integrations-core",
+    "slack_channel": "#team-integrations",
+    "sla_hours": 12,
+    "escalation_contact": "@integrations-oncall"
+  }
+}

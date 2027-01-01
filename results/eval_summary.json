@@ -1,0 +1,57 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "request_delay_seconds": 4.2,
+  "total_cases": 12,
+  "passed_cases": 11,
+  "failed_cases": 1,
+  "pass_rate": 0.9167,
+  "check_breakdown": {
+    "tools_used_correctly": {
+      "passed": 12,
+      "failed": 0,
+      "rate": 1.0
+    },
+    "valid_schema": {
+      "passed": 12,
+      "failed": 0,
+      "rate": 1.0
+    },
+    "severity_match": {
+      "passed": 11,
+      "failed": 1,
+      "rate": 0.9167
+    },
+    "routing_match": {
+      "passed": 12,
+      "failed": 0,
+      "rate": 1.0
+    }
+  },
+  "difficulty_breakdown": {
+    "easy": {
+      "passed": 2,
+      "total": 3,
+      "rate": 0.6667
+    },
+    "duplicate-match": {
+      "passed": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "ambiguous-severity": {
+      "passed": 2,
+      "total": 2,
+      "rate": 1.0
+    },
+    "multi-component": {
+      "passed": 2,
+      "total": 2,
+      "rate": 1.0
+    },
+    "unknown-component": {
+      "passed": 2,
+      "total": 2,
+      "rate": 1.0
+    }
+  }
+}
